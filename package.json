@@ -1,0 +1,10 @@
+{
+  "name": "gesture-particles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hand gesture controlled 3D particle visualization with Three.js and MediaPipe",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "start": "npx serve . -p 3000"
+  }
+}

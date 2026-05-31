@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gesture Particles — Hand-Controlled 3D Visualizer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3.1675466862/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <canvas id="three-canvas"></canvas>
+
+  <div id="webcam-panel">
+    <div id="webcam-wrap">
+      <video id="webcam" autoplay playsinline muted></video>
+      <canvas id="landmark-canvas"></canvas>
+    </div>
+    <div id="webcam-footer">
+      <div id="hand-status">
+        <div id="status-dot"></div>
+        <span id="status-label">Initializing...</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="gesture-label">
+    SHOW YOUR HAND
+    <small>Fist = contract &nbsp;|&nbsp; Open = expand &nbsp;|&nbsp; Move = rotate</small>
+  </div>
+
+  <div id="hint-bar">
+    <div class="hint-item"><span class="hint-key">握拳</span>粒子汇聚收缩</div>
+    <div class="hint-item"><span class="hint-key">张手</span>粒子向外扩散</div>
+    <div class="hint-item"><span class="hint-key">移动手掌</span>旋转视角</div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
